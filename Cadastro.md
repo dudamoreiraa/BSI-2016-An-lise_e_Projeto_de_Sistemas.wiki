@@ -5,7 +5,7 @@ Efetuar cadastro de turmas no sistema
 1. Secretária
 
 ### PRÉ-CONDIÇÕES
-1. {Pré-Condições 1}
+1. CDU {Pré-Condições 1}
 2. {Pré-Condições 2}
 
 ### FLUXO PRINCIPAL
@@ -14,4 +14,4 @@ Efetuar cadastro de turmas no sistema
 3. {Passo 3}
 
 ### FLUXOS ALTERNATIVOS
-**Alternativa ao passo 1 - (Passo 1)**
+**Alternativa ao Passo 1 - (Passo 1)**

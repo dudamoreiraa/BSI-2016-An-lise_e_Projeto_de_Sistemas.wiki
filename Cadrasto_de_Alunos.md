@@ -1,7 +1,11 @@
 Nome: 
+
 Nome da Mãe:
+
 Nome do Pai:
-Endereço:        
+
+Endereço: 
+       
 Telefone:
 
 

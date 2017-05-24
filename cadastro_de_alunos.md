@@ -15,12 +15,12 @@ Efetuar Cadastro de Alunos no Sistema
 8. Sistema exibe mensagem "Salva com sucesso"
 
 ### FLUXOS ALTERNATIVOS
-Alternativo ao passo 1-{Passo 1}**
+
 1. Usuário preenche o Campo de Cadastramento Obrigatório
 2. Sistema Válida RN1
 
 ### ESTRUTURA DE DADOS
-**(Entidade 1)**
+
 1. Nome
 2. Sexo
 3. Idade

@@ -1,41 +1,38 @@
-### DESCRIÇÃO 
-Efetuar Cadastro do Professor
+### DESCRIÇÃO
+Efetuar Cadastro de Professor no Sistema.
 
 ### ATORES
-Secretaria
+1. Secretária.
 
-### PRÉ-CONDIÇÕES
-1. Ter Executado [Cadastrar Curso]{Cadastrar-Curso}
-2. Ter Executado [Cadastrar Disciplina]{Cadastrar-Disciplina}
+### FLUXO PRINCIPAL
+1. Acessar o Link "Cadastrar Professor".
+2. Sistema abre a Tela de Cadastro Conforme o Protótipo.
+3. Preenche Informações nos Campos Solicitados.
+4. Usuário Clica no botão "Salvar".
+5. Sistema Validar RN (Regra de Negocio).
+6. Sistema Exibe a Mensagem "Professor Cadastrado".
 
-### FLUXO-PRINCIPAL
-1. Acessar o Link "Cadastro do Professor"
-2. Sistema mostra consulta do Professor
-3. Usuário clica na tecla "Cadastrar"
-4. Usuário Abre a tela de cadastro (Conforme protótipo anexo)
-5. Usuário Preenche as informações
-6. Usuário Clica no botão "Salvar"
-7. Sistema valida as regras de negocio
-8. Sistema exibe mensagem "Salva com sucesso"
-
-### FLUXOS ALTERNATIVOS
-Alternativo ao passo 1-{Passo 1}**
-1. {Passo 1}
-2. {Passo 2}
-3. {Passo 3}
-
-Alternativo ao passo 3-{Passo 3}**
-1. {Passo 1}
-2. {Passo 2}
-3. {Passo 3}
+### FLUXO ALTERNATIVO
+**Alternativa ao passo 5**
+1. Usuário não Preenche os Campos de Cadastramento Obrigatório.
+2. Sistema valida RN1.
+3. Sistema Exibe a Mensagem " Preencha os Campos Obrigatórios (*)".
 
 ### ESTRUTURA DE DADOS
-**(Entidade 1)**
-1. Ano da turma
-2. 
-3. {Campo 3}
+**Professor**
+1. Nome.
+2. Sexo.
+3. Idade.
+4. RG.
+5. CPF.
+6. Endereço.
+7. Estado Civil.
+8. Graduação.
+9. Telefones.
+10. Celular.
+11. Email.
+12. Disciplina.
+13. Turma.
 
-### REGRAS-DE-NEGOCIO
-1. R1 - Valida Nome da turma (Tamanho, Não duplicado)
-2. R2 - 
-3. {Regra 3} 
+### REGRA DE NEGÓCIO
+1. Válidar o Preenchimento do Campos de Cadastramento (Tamanho Mínimo, Selecionar Opções).

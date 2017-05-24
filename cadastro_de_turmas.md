@@ -5,7 +5,7 @@ Efetuar Cadastro de Turma.
 Secretária.
 
 ### PRÉ-CONDIÇÕES
-1. [Cadastrar Curso](Cadastrar-Curso)
+1. [Cadastrar Disciplina](Cadastrar-Disciplina)
 
 ### FLUXO-PRINCIPAL
 1. Acessar o Link "Cadastro da Turma".

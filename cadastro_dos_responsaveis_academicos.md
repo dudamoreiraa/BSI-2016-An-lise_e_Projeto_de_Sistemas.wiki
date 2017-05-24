@@ -25,7 +25,7 @@ Alternativa ao passo 5.
 3. Mensagem "Deve Preencher os Campos Obrigatórios"
 
 ### ESTRUTURA DE DADOS
-**(Responsável)**
+
 1. Nome
 2. Aluno pelo Qual é Responsável
 3. Endereço

@@ -1,31 +1,32 @@
-### DESCRIÇÃO 
-Efetuar cadastro de Disciplina no Sistema.
+### DESCRIÇÃO
+Efetuar Cadastro de Disciplina no Sistema.
 
 ### ATORES
 1. Secretária.
 
 ### PRÉ-CONDIÇÕES
-1. [Cadastrar Disciplina](Cadastrar-Disciplina)
+1. Ter Executado [Cadastrar Professor](Cadastrar-Professor).
 
-### FLUXO-PRINCIPAL
-1. Acessar o Link "Cadastro do Disciplina".
-2. Usuário Clica na Tecla "Cadastrar".
-3. Usuário Abre a tela de Cadastro (Conforme protótipo anexo).
-4. Usuário Preenche as Informações.
-5. Usuário Clica no Botão "Salvar".
-6. Sistema Válida as Regras de Negócio.
-7. Sistema Exibe Mensagem "Salva com Sucesso".
+### FLUXO PRINCIPAL
+1. Acessar o link "Cadastrar Disciplina".
+2. Sistema mostra consulta de disciplina.
+3. Usuário clica no botão "Cadastrar".
+4. Sistema abre a tela de cadastro conforme protótipo.
+5. Preenche a informação.
+6. Usuário clica no botão "Salvar".
+7. Sistema Validar RN (Regra de Negócio).
+8. Sistema Exibe a Mensagem "Disciplina Salva com Sucesso"
 
-### FLUXOS ALTERNATIVOS
-Alternativa ao passo 6.
-1. Usuário Não Preencheu os Campos Obrigatórios.
-2. Valida RN1.
-3. Mensagem "Deve Preencher os Campos Obrigatórios".
+### FLUXO ALTERNATIVO
+**Alternativa ao passo 7**
+1. Usuário Não Preenche Disciplina.
+2. Sistema Válida RN1.
+3. Sistema exibe a Mensagem "Disciplina Inexistente".
 
 ### ESTRUTURA DE DADOS
-Disciplina
-1. Nome do Professor.
+**Disciplina**
+1. Professor.
 2. Nome Disciplina.
 
-### REGRAS-DE-NEGÓCIO
-1. R1 - Válida Disciplina.
+### REGRA DE NEGÓCIO
+1. Válidar a disciplina.

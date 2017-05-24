@@ -1,41 +1,32 @@
 ### DESCRIÇÃO 
-Efetuar Cadastro de Turma
+Efetuar Cadastro de Turma.
 
 ### ATORES
-Secretaria
+Secretária.
 
 ### PRÉ-CONDIÇÕES
 1. Ter Executado [Cadastrar Curso]{Cadastrar-Curso}
 2. Ter Executado [Cadastrar Disciplina]{Cadastrar-Disciplina}
 
 ### FLUXO-PRINCIPAL
-1. Acessar o Link "Cadastro da Turma"
-2. Sistema mostra consulta de turmas
-3. Usuário clica na tecla "Cadastrar"
-4. Usuário Abre a tela de cadastro (Conforme protótipo anexo)
-5. Usuário Preenche as informações
-6. Usuário Clica no botão "Salvar"
-7. Sistema valida as regras de negocio
-8. Sistema exibe mensagem "Salva com sucesso"
+1. Acessar o Link "Cadastro da Turma".
+2. Sistema Mostra Consulta de Turmas.
+3. Usuário Clica na Tecla "Cadastrar".
+4. Usuário Abre a tela de Cadastro (Conforme Protótipo anexo).
+5. Usuário Preenche as Informações.
+6. Usuário Clica no botão "Salvar".
+7. Sistema valida as regras de negocio.
+8. Sistema exibe mensagem "Salva com sucesso".
 
 ### FLUXOS ALTERNATIVOS
 Alternativo ao passo 1-{Passo 1}**
-1. {Passo 1}
-2. {Passo 2}
-3. {Passo 3}
-
-Alternativo ao passo 3-{Passo 3}**
-1. {Passo 1}
-2. {Passo 2}
-3. {Passo 3}
+1. 
+2. 
+3. 
 
 ### ESTRUTURA DE DADOS
-**(Entidade 1)**
-1. Ano da turma
-2. 
-3. {Campo 3}
+1. Ano da turma.
 
-### REGRAS-DE-NEGOCIO
-1. R1 - Valida Nome da turma (Tamanho, Não duplicado)
-2. R2 - 
-3. {Regra 3} 
+
+### REGRAS-DE-NEGÓCIO
+1. R1 - Válida Nome da Turma (Tamanho, Não duplicado).

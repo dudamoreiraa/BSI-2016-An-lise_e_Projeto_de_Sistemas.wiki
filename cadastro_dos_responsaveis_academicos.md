@@ -16,7 +16,7 @@ Efetuar Cadastro do Responsável Acadêmico no Sistema
 5. Usuário Preenche as Informações
 6. Usuário Clica no Botão "Salvar"
 7. Sistema Válida as Regras de Negócio
-8. Sistema exibe Mensagem "Salva com Sucesso"
+8. Sistema Exibe Mensagem "Salva com Sucesso"
 
 ### FLUXOS ALTERNATIVOS
 Alternativa ao passo 5.

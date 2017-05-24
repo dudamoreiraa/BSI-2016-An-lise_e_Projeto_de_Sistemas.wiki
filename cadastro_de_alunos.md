@@ -6,16 +6,15 @@ Efetuar Cadastro de Alunos no Sistema
 
 ### FLUXO-PRINCIPAL
 1. Acessar o Link "Cadastro do Aluno"
-2. Sistema mostra Consulta de Alunos
-3. Usuário Clica na Tecla "Cadastrar"
-4. Usuário Abre a tela de Cadastro (Conforme Protótipo Anexo)
-5. Usuário Preenche as Informações
-6. Usuário Clica no botão "Salvar"
-7. Sistema válida as regras de Negócio
-8. Sistema exibe mensagem "Salva com sucesso"
+2. Usuário Clica na Tecla "Cadastrar"
+3. Usuário Abre a tela de Cadastro (Conforme Protótipo Anexo)
+4. Usuário Preenche as Informações
+5. Usuário Clica no botão "Salvar"
+6. Sistema válida as regras de Negócio
+7. Sistema exibe mensagem "Salva com sucesso"
 
 ### FLUXOS ALTERNATIVOS
-
+Alternativa ao passo 6
 1. Usuário preenche o Campo de Cadastramento Obrigatório
 2. Sistema Válida RN1
 

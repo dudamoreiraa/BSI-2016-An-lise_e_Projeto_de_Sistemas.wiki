@@ -6,7 +6,6 @@ Secretária.
 
 ### PRÉ-CONDIÇÕES
 1. [Cadastrar Curso](Cadastrar-Curso)
-2. [Cadastrar Disciplina](Cadastrar-Disciplina)
 
 ### FLUXO-PRINCIPAL
 1. Acessar o Link "Cadastro da Turma".

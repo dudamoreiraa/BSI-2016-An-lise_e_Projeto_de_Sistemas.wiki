@@ -20,14 +20,12 @@ Efetuar cadastro de Disciplina no Sistema.
 Alternativa ao passo 6.
 1. Usuário Não Preencheu os Campos Obrigatórios.
 2. Valida RN1.
-3. Mensagem "Deve preencher os campos obrigatórios".
+3. Mensagem "Deve Preencher os Campos Obrigatórios".
 
 ### ESTRUTURA DE DADOS
-**(Responsável)**
-1. Nome.
-2. Aluno pelo Qual é Responsável.
-3. Endereço.
-4. Telefone.
+Disciplina
+1. Nome do Professor.
+2. Nome Disciplina.
 
 ### REGRAS-DE-NEGÓCIO
-1. R1 - Válida Preenchimento dos Campos Obrigatórios.
+1. R1 - Válida Disciplina.

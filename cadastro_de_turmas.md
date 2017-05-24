@@ -1,31 +1,36 @@
-### DESCRIÇÃO 
-Efetuar Cadastro de Turma.
+## DESCRIÇÃO
+Efetuar cadastro de turmas no sistema.
 
 ### ATORES
-Secretária.
+1. Secretaria
 
 ### PRÉ-CONDIÇÕES
-1. [Cadastrar Disciplina](Cadastrar-Disciplina)
+1. Ter executado [Cadastrar Cursos](Cadastrar-Cursos)
+2. Ter executado [Cadastrar Disciplina](Cadastrar-Disciplina)
 
-### FLUXO-PRINCIPAL
-1. Acessar o Link "Cadastro da Turma".
-2. Sistema Mostra Consulta de Turmas.
-3. Usuário Clica na Tecla "Cadastrar".
-4. Usuário Abre a tela de Cadastro (Conforme Protótipo anexo).
-5. Usuário Preenche as Informações.
-6. Usuário Clica no botão "Salvar".
-7. Sistema valida as regras de negocio.
-8. Sistema exibe mensagem "Salva com sucesso".
+### FLUXO PRINCIPAL
+1. Acessar o link "Cadastrar de Turma".
+2. Sistema mostra consulta de turmas.
+3. Usuário clica no botão "Cadastrar".
+4. Sistema abre a tela de cadastro conforme protótipo.
+5. Preenche informações.
+6. Usuário clica no botão "Salvar".
+7. Sistema Validar RN (Regra de Negocio).
+8. Sistema exibe a mensagem "Informações salva com sucesso"
 
-### FLUXOS ALTERNATIVOS
-Alternativo ao passo 1-{Passo 1}**
-1. 
-2. 
-3. 
+### FLUXO ALTERNATIVO
+**Alternativa ao passo 7**
+1. Usuário não preenche nome da turma
+2. Sistema valida RN1
+3. Sistema exibe a mensagem "Nome da turma deve conter 5 caracteres"
 
 ### ESTRUTURA DE DADOS
-1. Ano da turma.
+**Turma**
+1. Ano Letivo
+2. Professor
+3. Disciplina
+4. Nome Turma
+5. Horários
 
-
-### REGRAS-DE-NEGÓCIO
-1. R1 - Válida Nome da Turma (Tamanho, Não duplicado).
+### REGRA DE NEGOCIO
+1. Validar nome da turma (Tamanho minimo, NÃO PERMITIR DUPLICADO)

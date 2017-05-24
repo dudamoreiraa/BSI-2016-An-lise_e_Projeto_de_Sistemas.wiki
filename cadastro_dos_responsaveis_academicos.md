@@ -1,5 +1,5 @@
 ### DESCRIÇÃO 
-Efetuar cadastro do responsável acadêmico no sistema
+Efetuar Cadastro do Responsável Acadêmico no Sistema
 
 ### ATORES
 1. Secretária 
@@ -10,17 +10,17 @@ Efetuar cadastro do responsável acadêmico no sistema
 
 ### FLUXO-PRINCIPAL
 1. Acessar o Link "Cadastro do Responsável Acâdemico"
-2. Sistema mostra consulta dos Responsáveis acadêmicos
-3. Usuário clica na tecla "Cadastrar"
-4. Usuário Abre a tela de cadastro (Conforme protótipo anexo)
+2. Sistema mostra Consulta dos Responsáveis Acadêmicos
+3. Usuário Clica na Tecla "Cadastrar"
+4. Usuário Abre a Tela de Cadastro (Conforme Protótipo Anexo)
 5. Usuário Preenche as Informações
 6. Usuário Clica no Botão "Salvar"
-7. Sistema válida as Regras de Negócio
+7. Sistema Válida as Regras de Negócio
 8. Sistema exibe Mensagem "Salva com sucesso"
 
 ### FLUXOS ALTERNATIVOS
 Alternativa ao passo 5.
-1. Usuário Não Preencheu Os Campos Obrigatórios
+1. Usuário Não Preencheu os Campos Obrigatórios
 2. Válida RN1
 3. Mensagem "Deve Preencher os Campos Obrigatórios"
 

@@ -4,10 +4,6 @@ Efetuar cadastro de alunos no sistema
 ### ATORES
 1. Secretária
 
-### PRÉ-CONDIÇÕES
-1. Ter executado [] {Pré-Condições 1}
-2. {Pré-Condições 2}
-
 ### FLUXO-PRINCIPAL
 1. Acessar o Link "Cadastro do Aluno"
 2. Sistema mostra consulta de alunos
@@ -22,12 +18,6 @@ Efetuar cadastro de alunos no sistema
 Alternativo ao passo 1-{Passo 1}**
 1. Usuário preenche o campo de cadastramento obrigatório
 2. Sistema válida RN1
-3. 
-
-Alternativo ao passo 3-{Passo 3}**
-1. {Passo 1}
-2. {Passo 2}
-3. {Passo 3}
 
 ### ESTRUTURA DE DADOS
 **(Entidade 1)**

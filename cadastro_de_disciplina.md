@@ -5,10 +5,10 @@ Efetuar cadastro de Disciplina no Sistema.
 1. Secretária.
 
 ### PRÉ-CONDIÇÕES
-1. [Cadastrar Professor](Cadastrar-Professor)
+1. [Cadastrar Disciplina](Cadastrar-Disciplina)
 
 ### FLUXO-PRINCIPAL
-1. Acessar o Link "Cadastro do Responsável".
+1. Acessar o Link "Cadastro do Disciplina".
 2. Usuário Clica na Tecla "Cadastrar".
 3. Usuário Abre a tela de Cadastro (Conforme protótipo anexo).
 4. Usuário Preenche as Informações.

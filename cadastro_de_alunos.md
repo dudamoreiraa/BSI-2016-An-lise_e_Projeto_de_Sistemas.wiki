@@ -1,23 +1,23 @@
 ### DESCRIÇÃO
-Efetuar cadastro de alunos no sistema
+Efetuar Cadastro de Alunos no Sistema
 
 ### ATORES
 1. Secretária
 
 ### FLUXO-PRINCIPAL
 1. Acessar o Link "Cadastro do Aluno"
-2. Sistema mostra consulta de alunos
-3. Usuário clica na tecla "Cadastrar"
-4. Usuário Abre a tela de cadastro (Conforme protótipo anexo)
-5. Usuário Preenche as informações
+2. Sistema mostra Consulta de Alunos
+3. Usuário Clica na Tecla "Cadastrar"
+4. Usuário Abre a tela de Cadastro (Conforme Protótipo Anexo)
+5. Usuário Preenche as Informações
 6. Usuário Clica no botão "Salvar"
-7. Sistema válida as regras de negócio
+7. Sistema válida as regras de Negócio
 8. Sistema exibe mensagem "Salva com sucesso"
 
 ### FLUXOS ALTERNATIVOS
 Alternativo ao passo 1-{Passo 1}**
-1. Usuário preenche o campo de cadastramento obrigatório
-2. Sistema válida RN1
+1. Usuário preenche o Campo de Cadastramento Obrigatório
+2. Sistema Válida RN1
 
 ### ESTRUTURA DE DADOS
 **(Entidade 1)**
@@ -33,4 +33,4 @@ Alternativo ao passo 1-{Passo 1}**
 10. Email
 
 ### REGRAS-DE-NEGOCIO
-1. R1 - Válida o preechimento do campo de cadastramento (Tamanho, Selecionar Opções).
+1. R1 - Válida o Preechimento do Campo de Cadastramento (Tamanho, Selecionar Opções).

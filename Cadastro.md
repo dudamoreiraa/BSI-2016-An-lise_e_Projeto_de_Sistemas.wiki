@@ -1,3 +1,5 @@
+## Cadastro
+
 [Cadastro de Alunos](https://github.com/dudamoreiraa/BSI-2016-an-lise_e_projeto_de_sistemas/wiki/Cadastro-_de_Alunos)
 
 [Cadastro de Disciplina](https://github.com/dudamoreiraa/BSI-2016-an-lise_e_projeto_de_sistemas/wiki/cadastro_de_disciplina)
@@ -9,14 +11,6 @@
 [Cadastro dos Responsáveis Acadêmicos](https://github.com/dudamoreiraa/BSI-2016-an-lise_e_projeto_de_sistemas/wiki/cadastro_dos_responsaveis_academicos)
 
 ## Sistema Acadêmico
-
-### CADASTRO
-- [Cadastrar Aluno](Cadastrar-Aluno)
-- [Cadastrar Disciplina](Cadastrar-Disciplina)
-- [Cadastrar Turma](Cadastrar-Turma)
-- [Cadastrar Professor](Cadastrar-Professor)
-- [Cadastrar Responsável](Cadastrar-Responsável)
-- [Cadastrar Cursos](Cadastrar-Cursos)
 
 ### ACADÊMICO
 

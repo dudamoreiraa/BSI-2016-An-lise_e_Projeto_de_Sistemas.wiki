@@ -18,7 +18,7 @@
 - [Notas de Avaliações](Notas-Avaliações)
 - [Notas de Trabalhos](Notas-Trabalhos)
 - [Consultar Notas](Consultar-Notas)
-- [Consultar Agenda das avaliações](Consultar-Agenda)
+- [Consultar Agenda das Avaliações](Consultar-Agenda)
 - [Agendar Avaliações](Agendar-Avaliações)
 
 ### FINANCEIRO

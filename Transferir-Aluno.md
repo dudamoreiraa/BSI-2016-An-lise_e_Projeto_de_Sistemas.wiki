@@ -6,7 +6,7 @@ Efetuar Cadastro de Transferência do Aluno no Sistema.
 2. Coordenador.
 
 ### PRÉ-CONDIÇÕES
-1. [Cadastrar Transferência Aluno](Cadastrar-Transferência-Aluno)
+1. [Cadastrar Curso](Cadastrar-Curso)
 2. [Cadastrar Aluno](Cadastrar-Aluno)
 
 ### FLUXO PRINCIPAL

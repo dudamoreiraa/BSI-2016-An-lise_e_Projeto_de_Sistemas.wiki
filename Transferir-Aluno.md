@@ -9,6 +9,7 @@ Efetuar Cadastro de Transferência do Aluno no Sistema.
 1. [Cadastrar Aluno](Cadastrar-Aluno)
 2. [Cadastrar Curso](Cadastrar-Curso)
 3. [Cadastrar Turma](Cadastrar-Turma)
+4. [Cadastrar Responsável Financeiro](Cadastrar-Responsável-Financeiro)
 
 ### FLUXO PRINCIPAL
 1. Usuário Acessa a Tela de Transferência de Aluno.

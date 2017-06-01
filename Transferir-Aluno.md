@@ -22,7 +22,7 @@ Efetuar Cadastro de Transferência do Aluno no Sistema.
 10. Sistema Válida Regra RN2 - Não permitir Enturmação de Aluno com Pendência na Biblioteca.
 11. Sistema Válida Regra RN3 - Não permitir enturmação de aluno com pendencia Financeira.
 12. Sistema atualiza listagem de alunos na Turma.
-13. Usuário sELECIONA OPÇÃO "Finalizar".
+13. Usuário SELECIONA OPÇÃO "Finalizar".
 14. Sistema Atualiza Listagem de Turmas com Contadores.
 
 ### FLUXO ALTERNATIVO
@@ -43,5 +43,5 @@ Efetuar Cadastro de Transferência do Aluno no Sistema.
 2. RN2 Não Permitir Enturmação de Aluno com Pendências Na Biblioteca.
 3. RN3 Não Permitir Enturmação de Aluno com Pendência Financeira. 
 
-##PROTÓTIPOS
+###PROTÓTIPOS
 1. Listagem de Turmas

@@ -13,12 +13,12 @@ Efetuar Cadastro de Transferência do Aluno no Sistema.
 1. Usuário Acessa a Tela de Transferência de Aluno.
 2. Sistema Exibe a listagem de Alunos. (Código, Enturmados/Limite).
 3. Usuário Seleciona Aluno.
-4. Sistema Exibe Alunos enturmados na Turma Selecionada.
+4. Sistema Exibe Transferência de Aluno Selecionada.
 5. Preenche Informações.
 6. Usuário Seleciona Pesquisa de Alunos.
-7. Usuário Seleciona Aluno(s) a serem Enturmados
-8. Usuário Clica em "Enturmar".
-9. Sistema Válida Regra RN1 - Validar número máximo de alunos da turma.
+7. Usuário Seleciona Aluno(s) a serem Transferidos.
+8. Usuário Clica em "Transferir".
+9. Sistema Válida Regra RN1 - Validar número máximo de alunos de transferência de aluno.
 10. Sistema Válida Regra RN2 - Não permitir Enturmação de Aluno com Pendência na Biblioteca.
 11. Sistema Válida Regra RN3 - Não permitir enturmação de aluno com pendencia Financeira.
 12. Sistema atualiza listagem de alunos na Turma.

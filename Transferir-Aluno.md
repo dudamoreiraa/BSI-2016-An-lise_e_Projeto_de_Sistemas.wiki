@@ -8,7 +8,7 @@ Efetuar Cadastro de Transferência do Aluno no Sistema.
 ### PRÉ-CONDIÇÕES
 1. [Cadastrar Aluno](Cadastrar-Aluno)
 2. [Cadastrar Curso](Cadastrar-Curso)
-3.  [Cadastrar Turma] (Cadastrar-Turma)
+3. [Cadastrar Turma](Cadastrar-Turma)
 
 ### FLUXO PRINCIPAL
 1. Usuário Acessa a Tela de Transferência de Aluno.

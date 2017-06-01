@@ -10,9 +10,9 @@ Efetuar Cadastro de Transferência do Aluno no Sistema.
 2. [Cadastrar Aluno](Cadastrar-Aluno)
 
 ### FLUXO PRINCIPAL
-1. Usuário Acessa a Tela de Enturmação.
-2. Sistema Exibe a listagem de Turmas do Ano Letivo Anual (Código, Enturmados/Limite).
-3. Usuário Seleciona Turma.
+1. Usuário Acessa a Tela de Transferência de Aluno.
+2. Sistema Exibe a listagem de Alunos. (Código, Enturmados/Limite).
+3. Usuário Seleciona Aluno.
 4. Sistema Exibe Alunos enturmados na Turma Selecionada.
 5. Preenche Informações.
 6. Usuário Seleciona Pesquisa de Alunos.

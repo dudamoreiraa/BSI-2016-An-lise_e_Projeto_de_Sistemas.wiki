@@ -14,9 +14,9 @@ Efetuar Cadastro de Transferência do Aluno no Sistema.
 ### FLUXO PRINCIPAL
 1. Usuário Acessa a Tela de Transferência de Aluno.
 2. Sistema Exibe a Listagem de Transferência de Alunos. (Código, Transferir/Limite).
-3. Usuário Seleciona Aluno.
+3. Usuário Seleciona "Turma".
 4. Sistema Exibe Transferência de Aluno Selecionada.
-5. Preenche Informações.
+5. Usuário Seleciona "Pesquisa".
 6. Usuário Seleciona Pesquisa de Alunos.
 7. Usuário Seleciona Aluno(s) a serem Transferidos.
 8. Usuário Clica em "Transferir".

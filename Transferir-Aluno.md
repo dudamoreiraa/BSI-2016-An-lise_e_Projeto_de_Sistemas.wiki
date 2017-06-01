@@ -12,12 +12,12 @@ Efetuar Cadastro de Transferência do Aluno no Sistema.
 4. [Cadastrar Responsável Financeiro](Cadastrar-Responsável-Financeiro)
 
 ### FLUXO PRINCIPAL
-1. Usuário Acessa a Tela de Transferência de Aluno.
+1. Usuário Acessa a Tela de Transferência.
 2. Sistema Exibe a Listagem de Transferência de Alunos. (Código, Transferir/Limite).
 3. Usuário Seleciona "Turma".
 4. Sistema Exibe Transferência de Aluno Selecionada.
 5. Usuário Seleciona "Pesquisa".
-6. Usuário Seleciona Pesquisa de Alunos.
+6. Sistema mostra alunos após 
 7. Usuário Seleciona Aluno(s) a serem Transferidos.
 8. Usuário Clica em "Transferir".
 9. Sistema Válida Regra RN1 - Validar número máximo de alunos de transferência de aluno.

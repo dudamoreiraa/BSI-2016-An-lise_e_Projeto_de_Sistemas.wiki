@@ -3,6 +3,7 @@ Efetuar Enturmação de Alunos em Turmas Disponíveis no Sistema.
 
 ### ATORES
 1. |Secretária.
+:--------- | ------
 2. |Coordenador.
 
 ### PRÉ-CONDIÇÕES

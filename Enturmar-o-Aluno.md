@@ -12,7 +12,7 @@ Efetuar Enturmação de Alunos em Turmas Disponíveis no Sistema.
 
 ### FLUXO PRINCIPAL
 Nº | Descrição 
-:--------- | ------:
+--------- | ------:
 1    | Usuário Acessa a Tela de Enturmação.
 2   | Sistema Exibe a Listagem de Turmas do Ano Letivo Atual.
 3  | Usuário Seleciona "Turma".

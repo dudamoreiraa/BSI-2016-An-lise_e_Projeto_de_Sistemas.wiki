@@ -13,10 +13,6 @@ Nº | Descrição
 2   | [Cadastrar Turma](Cadastrar-Turma)
 3  | [Cadastrar Responsáveis Acadêmicos](Cadastrar-Responsáveis-Acadêmicos)
 
-1. [Cadastrar Aluno](Cadastrar-Aluno)
-2. [Cadastrar Turma](Cadastrar-Turma)
-3. [Cadastrar Responsáveis Acadêmicos](Cadastrar-Responsáveis-Acadêmicos)
-
 ### FLUXO PRINCIPAL
 Nº | Descrição 
 :--------- | ------

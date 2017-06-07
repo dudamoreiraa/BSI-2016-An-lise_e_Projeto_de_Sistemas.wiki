@@ -2,9 +2,8 @@
 Efetuar Enturmação de Alunos em Turmas Disponíveis no Sistema.
 
 ### ATORES
-1. |Secretária.
-:--------- | ------
-2. |Coordenador.
+1. Secretária.
+2. Coordenador.
 
 ### PRÉ-CONDIÇÕES
 1. [Cadastrar Aluno](Cadastrar-Aluno)
@@ -49,3 +48,11 @@ Nº | Descrição
 
 ### PROTÓTIPOS
 1. Listagem de Turmas
+
+### ESTRUTURA DE DADOS
+**Alternativa ao passo 7**
+Nº | Descrição
+:--------- | ------
+1     | Usuário não preenche nome da turma.
+2   | Sistema valida RN1.
+3  | Sistema exibe a mensagem "Nome da turma deve conter 5 caracteres".

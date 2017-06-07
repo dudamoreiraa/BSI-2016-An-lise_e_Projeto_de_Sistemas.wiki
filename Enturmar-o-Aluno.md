@@ -52,7 +52,7 @@ Nº | Descrição
 ### ESTRUTURA DE DADOS
 **Alternativa ao passo 7**
 Nº | Descrição
-:--------- | ------
+--------- | ------
 1     | Usuário não preenche nome da turma.
 2   | Sistema valida RN1.
 3  | Sistema exibe a mensagem "Nome da turma deve conter 5 caracteres".

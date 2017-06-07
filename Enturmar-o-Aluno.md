@@ -55,3 +55,12 @@ Seq | Ação
 3  | Usuário Seleciona "Turma".
 4  | Sistema Exibe Alunos Enturmados na Turma Selecionada. 
 5  | Usuário Seleciona "Pesquisa de Alunos".
+6  |
+7  |
+8 |
+9|
+10|
+11|
+12|
+13|
+14|

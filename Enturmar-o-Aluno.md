@@ -50,7 +50,7 @@ Efetuar Enturmação de Alunos em Turmas Disponíveis no Sistema.
 
 
 
-Alimentos | Preço
+### FLUXO PRINCIPAL
 --------- | ------
 Arroz     | R$ 10
 Feijão    | R$ 8

@@ -28,18 +28,24 @@ Nº | Descrição
 13|Usuário Seleciona Opção "Finalizar".
 14|Sistema Atualiza Listagem de Turmas com Contadores.
 
-### FLUXO ALTERNATIVO
+### ESTRUTURA DE DADOS
 **Alternativa ao passo 7**
-1. Usuário não preenche nome da turma.
-2. Sistema valida RN1.
-3. Sistema exibe a mensagem "Nome da turma deve conter 5 caracteres".
+
+Nº | Descrição
+--------- | ------
+1     | Usuário não preenche nome da turma.
+2   | Sistema valida RN1.
+3  | Sistema exibe a mensagem "Nome da turma deve conter 5 caracteres".
 
 ### ESTRUTURA DE DADOS
 **ENTURMAÇÃO**
-1. [Aluno](Cadastrar_Aluno)
-2. [Turma](Cadastrar_Turma)
-3. DATAHORA
-4. USUÁRIO
+
+Nº | Descrição
+--------- | ------
+1     | [Aluno](Cadastrar_Aluno)
+2   | [Turma](Cadastrar_Turma)
+3  | DATAHORA
+4  | USUÁRIO.
 
 ### REGRA DE NEGÓCIO
 1. RN1 Validar número máximo de Alunos por Turma.
@@ -49,11 +55,3 @@ Nº | Descrição
 ### PROTÓTIPOS
 1. Listagem de Turmas
 
-### ESTRUTURA DE DADOS
-**Alternativa ao passo 7**
-
-Nº | Descrição
---------- | ------
-1     | Usuário não preenche nome da turma.
-2   | Sistema valida RN1.
-3  | Sistema exibe a mensagem "Nome da turma deve conter 5 caracteres".

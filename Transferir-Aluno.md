@@ -36,9 +36,12 @@ Nº | Descrição de Fluxo Principal
 
 ### FLUXO ALTERNATIVO
 **Alternativa ao passo 9** {Validação RN1}
-1. Usuário Seleciona Maior Número de Alunos do que Permitido no Cadastro da Turma.
-2. Sistema Exibe Mensagem "Turma esta em uma Posição Elevada do Limite".
-3. Sistema não Realiza Enturmação.
+
+Nº | Descrição do Fluxo Alternativo
+--------- | ------
+1     | Usuário Seleciona Maior Número de Alunos do que Permitido no Cadastro da Turma.
+2   | Sistema Exibe Mensagem "Turma esta em uma Posição Elevada do Limite".
+3  | Sistema não Realiza Enturmação.
 
 ### ESTRUTURA DE DADOS
 **Enturmação**

@@ -54,6 +54,10 @@ Nº | Descrição de Pré-Condições
 4 | Usuário.
 
 ### REGRA DE NEGÓCIO
-1. RN1 Validar Número Máximo de Alunos por Turma.
-2. RN2 Não Permitir Enturmação de Aluno com Pendências na Biblioteca.
-3. RN3 Não Permitir Enturmação de Aluno com Pendências Financeira. 
+
+
+Nº | Descrição de Regra de Negócio
+--------- | ------
+1     | RN1 Validar Número Máximo de Alunos por Turma.
+2   | RN2 Não Permitir Enturmação de Aluno com Pendências na Biblioteca.
+3  | RN3 Não Permitir Enturmação de Aluno com Pendências Financeira. 

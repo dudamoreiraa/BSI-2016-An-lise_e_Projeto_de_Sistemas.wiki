@@ -1,5 +1,5 @@
 ## DESCRIÇÃO
-Efetuar Cadastro de Transferência do Aluno no Sistema.
+Efetuar Transferência do Aluno no Sistema.
 
 ### ATORES
 1. Secretária.
@@ -13,25 +13,25 @@ Efetuar Cadastro de Transferência do Aluno no Sistema.
 
 ### FLUXO PRINCIPAL
 1. Usuário Acessa a Tela de Transferência.
-2. Sistema Exibe a Listagem de Transferência de Alunos. (Código, Transferir/Limite).
-3. Usuário Seleciona "Turma".
-4. Sistema Exibe Transferência de Aluno Selecionada.
+2. Sistema Exibe a Listagem de Turmas do Ano Letivo Atual. 
+3. Usuário Seleciona "Transferência de Turma".
+4. Sistema Exibe Listagem dos Alunos na Turma Selecionada.
 5. Usuário Seleciona "Pesquisa".
-6. Sistema mostra alunos após 
-7. Usuário Seleciona Aluno(s) a serem Transferidos.
-8. Usuário Clica em "Transferir".
-9. Sistema Válida Regra RN1 - Validar número máximo de alunos de transferência de aluno.
-10. Sistema Válida Regra RN2 - Não permitir Transferência de Aluno com Pendência na Biblioteca.
-11. Sistema Válida Regra RN3 - Não permitir transferir de aluno com pendencia Financeira.
-12. Sistema atualiza listagem de alunos na Turma.
-13. Usuário SELECIONA OPÇÃO "Finalizar".
+6. Sistema Mostra Alunos Adequados para fazer Parte da Turma. 
+7. Usuário Seleciona Aluno(s) a serem Enturmados.
+8. Usuário Clica em "Enturmar".
+9. Sistema Válida Regra RN1 - Validar número máximo de alunos por Turma.
+10. Sistema Válida Regra RN2 - Não Permitir Enturmação de Aluno com Pendência na Biblioteca.
+11. Sistema Válida Regra RN3 - Não Permitir Enturmação de Aluno com Pendência Financeira.
+12. Sistema Atualiza Listagem de Alunos na Turma.
+13. Usuário Seleciona Opção "Finalizar".
 14. Sistema Atualiza Listagem de Turmas com Contadores.
 
 ### FLUXO ALTERNATIVO
-**Alternativa ao passo 7**
-1. Usuário não preenche nome da turma.
-2. Sistema valida RN1.
-3. Sistema exibe a mensagem "Nome da turma deve conter 5 caracteres".
+**Alternativa ao passo 9** {Validação RN1}
+1. Usuário Seleciona mais Alunos do que Permitido no Cadastro da Turma.
+2. Sistema exibe mensagem "Turma Acima do Limite".
+3. Sistema não efetua enturmação.
 
 ### ESTRUTURA DE DADOS
 **Transferência**

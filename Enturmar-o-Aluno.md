@@ -2,8 +2,8 @@
 Efetuar Enturmação de Alunos em Turmas Disponíveis no Sistema.
 
 ### ATORES
-1. Secretária.
-2. Coordenador.
+1. |Secretária.
+2. |Coordenador.
 
 ### PRÉ-CONDIÇÕES
 1. [Cadastrar Aluno](Cadastrar-Aluno)
@@ -11,8 +11,8 @@ Efetuar Enturmação de Alunos em Turmas Disponíveis no Sistema.
 3. [Cadastrar Responsáveis Acadêmicos](Cadastrar-Responsáveis-Acadêmicos)
 
 ### FLUXO PRINCIPAL
-Nº | Descrição, 
---------- | ------
+Nº | Descrição 
+:--------- | ------:
 1    | Usuário Acessa a Tela de Enturmação.
 2   | Sistema Exibe a Listagem de Turmas do Ano Letivo Atual.
 3  | Usuário Seleciona "Turma".

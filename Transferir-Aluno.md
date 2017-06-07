@@ -29,21 +29,18 @@ Efetuar Transferência do Aluno no Sistema.
 
 ### FLUXO ALTERNATIVO
 **Alternativa ao passo 9** {Validação RN1}
-1. Usuário Seleciona mais Alunos do que Permitido no Cadastro da Turma.
-2. Sistema exibe mensagem "Turma Acima do Limite".
-3. Sistema não efetua enturmação.
+1. Usuário Seleciona Maior Número de Alunos do que Permitido no Cadastro da Turma.
+2. Sistema Exibe Mensagem "Turma esta em uma Posição Elevada do Limite".
+3. Sistema não Realiza Enturmação.
 
 ### ESTRUTURA DE DADOS
-**Transferência**
-1. [Aluno](Cadastrar_Aluno)
-2. [Turma](Cadastrar_Turma)
-3. DATAHORA
-4. USUÁRIO
+**Enturmação**
+1. Aluno.
+2. Turma.
+3. Data Hora.
+4. Usuário.
 
 ### REGRA DE NEGÓCIO
-1. RN1 Validar número máximo de Alunos por Turma.
-2. RN2 Não Permitir Transferência de Aluno com Pendências Na Biblioteca.
-3. RN3 Não Permitir Transferência de Aluno com Pendência Financeira. 
-
-### PROTÓTIPOS
-1. Listagem de Turmas
+1. RN1 Validar Número Máximo de Alunos por Turma.
+2. RN2 Não Permitir Enturmação de Aluno com Pendências na Biblioteca.
+3. RN3 Não Permitir Enturmação de Aluno com Pendências Financeira. 

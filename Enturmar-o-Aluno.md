@@ -51,6 +51,7 @@ Nº | Descrição
 
 ### ESTRUTURA DE DADOS
 **Alternativa ao passo 7**
+
 Nº | Descrição
 --------- | ------
 1     | Usuário não preenche nome da turma.

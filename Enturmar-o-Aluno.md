@@ -50,7 +50,8 @@ Efetuar Enturmação de Alunos em Turmas Disponíveis no Sistema.
 ### FLUXO PRINCIPAL
 Seq | Ação
 --------- | ------
-1    | R$ 10
-2   | R$ 8
-3  | R$ 7
-4  | R$ 8
+1    | Usuário Acessa a Tela de Enturmação.
+2   | Sistema Exibe a Listagem de Turmas do Ano Letivo Atual.
+3  | Usuário Seleciona "Turma".
+4  | Sistema Exibe Alunos Enturmados na Turma Selecionada. 
+5  | Usuário Seleciona "Pesquisa de Alunos".

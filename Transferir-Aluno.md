@@ -9,10 +9,10 @@ Efetuar Transferência do Aluno no Sistema.
 
 Nº | Descrição de Pré-Condições
 --------- | ------
-1.     | [Cadastrar Aluno](Cadastrar-Aluno)
-2.   | [Cadastrar Turma](Cadastrar-Turma)
-3.  | [Cadastrar Responsáveis Acadêmicos](Cadastrar-Responsáveis-Acadêmicos)
-4.  |[Cadastrar Responsável Financeiro](Cadastrar-Responsável-Financeiro)
+1     | [Cadastrar Aluno](Cadastrar-Aluno)
+2   | [Cadastrar Turma](Cadastrar-Turma)
+3  | [Cadastrar Responsáveis Acadêmicos](Cadastrar-Responsáveis-Acadêmicos)
+4  |[Cadastrar Responsável Financeiro](Cadastrar-Responsável-Financeiro)
 
 
 ### FLUXO PRINCIPAL

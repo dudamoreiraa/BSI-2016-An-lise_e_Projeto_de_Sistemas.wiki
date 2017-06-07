@@ -12,8 +12,8 @@
 
 ### ACADÊMICO
 
-- [Enturmar o Aluno](Enturmar-o-Aluno)
-- [Transferir Aluno](Transferir-Aluno)
+- [Enturmar o Aluno](Enturmar-Aluno)
+- [Transferência de Aluno](Transferência-Aluno)
 - [Consultar Notas](Consultar-Notas)
 - [Notas de Avaliações](Notas-Avaliações)
 - [Notas de Trabalhos](Notas-Trabalhos)

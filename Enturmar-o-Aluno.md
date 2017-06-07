@@ -7,7 +7,7 @@ Efetuar Enturmação de Alunos em Turmas Disponíveis no Sistema.
 
 ### PRÉ-CONDIÇÕES
 
-Nº | Pré-Condições
+Nº | Descrição de Pré-Condições
 --------- | ------
 1     | [Cadastrar Aluno](Cadastrar-Aluno)
 2   | [Cadastrar Turma](Cadastrar-Turma)
@@ -15,7 +15,7 @@ Nº | Pré-Condições
 
 ### FLUXO PRINCIPAL
 
-Nº | Fluxo
+Nº | Descrição do Fluxo Principal
 :--------- | ------
 1    | Usuário Acessa a Tela de Enturmação.
 2   | Sistema Exibe a Listagem de Turmas do Ano Letivo Atual.
@@ -35,7 +35,7 @@ Nº | Fluxo
 ### Fluxo Alternativo
 **Alternativa ao passo 9** - {Validação da RN1}
 
-Nº | Fluxo
+Nº | Descrição do Fluxo Alternativo
 --------- | ------
 1     | Usuário Seleciona Maior Número de Alunos do que Permitido no Cadastro da Turma.
 2   | Sistema Exibe Mensagem "Turma esta em uma Posição Elevada do Limite".
@@ -44,7 +44,7 @@ Nº | Fluxo
 ### ESTRUTURA DE DADOS
 **Alternativa ao passo 7**
 
-Nº | Estrutura
+Nº | Descrição de Estrutura de Dados
 --------- | ------
 1     | Usuário não preenche nome da turma.
 2   | Sistema valida RN1.
@@ -53,7 +53,7 @@ Nº | Estrutura
 ### ESTRUTURA DE DADOS
 **ENTURMAÇÃO**
 
-Nº | Estrutura
+Nº | Descrição de Estrutura de Dados
 --------- | ------
 1     | Aluno.
 2   | Turma.
@@ -62,7 +62,7 @@ Nº | Estrutura
 
 ### REGRA DE NEGÓCIO
 
-Nº | Regra
+Nº | Descrição de Regra de Negócio
 --------- | ------
 1     | RN1 Validar número máximo de Alunos por Turma.
 2   | RN2 Não Permitir Enturmação de Aluno com Pendências Na Biblioteca.

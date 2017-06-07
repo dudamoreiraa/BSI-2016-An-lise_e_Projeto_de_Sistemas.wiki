@@ -23,7 +23,7 @@ Nº | Descrição de Fluxo Principal
 2   | Sistema Exibe a Listagem de Turmas do Ano Letivo Atual. 
 3  | Usuário Seleciona "Transferência de Turma".
 4 |Sistema Exibe Listagem dos Alunos na Turma Selecionada.
-5|Usuário Seleciona "Pesquisa".
+5|Usuário Seleciona "Transferência de Aluno".
 6|Sistema Mostra Alunos Adequados para fazer Parte da Turma. 
 7|Usuário Seleciona Aluno(s) a serem Enturmados.
 8|Usuário Clica em "Enturmar".

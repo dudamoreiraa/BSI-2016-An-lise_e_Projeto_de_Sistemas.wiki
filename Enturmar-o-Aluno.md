@@ -33,13 +33,24 @@ Nº | Descrição do Fluxo Principal
 14|Sistema Atualiza Listagem de Turmas com Contadores.
 
 ### Fluxo Alternativo
-**Alternativa ao passo 9** - {Validação da RN1}
+**Alternativa ao passo 9** - Validação da RN1
 
 Nº | Descrição do Fluxo Alternativo
 --------- | ------
 1     | Usuário Seleciona Maior Número de Alunos do que Permitido no Cadastro da Turma.
 2   | Sistema Exibe Mensagem "Turma esta em uma Posição Elevada do Limite".
 3  | Sistema não Realiza Enturmação.
+
+**Alternativa ao passo 10** - Validação da RN2
+
+Nº | Descrição do Fluxo Alternativo
+--------- | ------
+1     | Usuário Seleciona Aluno com Pendência Financeira na Biblioteca.
+2   | Sistema Exibe Mensagem "Aluno esta com Pendência Financeira na Biblioteca".
+3  | Sistema não Realiza Enturmação.
+
+**Alternativa ao passo 11** - Validação da RN3
+
 
 ### ESTRUTURA DE DADOS
 **Alternativa ao passo 7**

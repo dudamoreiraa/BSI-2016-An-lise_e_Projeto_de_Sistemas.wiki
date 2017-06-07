@@ -34,6 +34,11 @@ Nº | Descrição
 ### Fluxo Alternativo
 **Alternativa ao passo 9** - {Validação da RN1}
 
+Nº | Fluxo
+--------- | ------
+1     | Usuário Seleciona Maior Número de Alunos do que Permitido no Cadastro da Turma.
+2   | Sistema Exibe Mensagem "Turma esta em uma Posição Elevada do Limite".
+3  | Sistema não Realiza Enturmação.
 
 
 

@@ -47,12 +47,10 @@ Efetuar Enturmação de Alunos em Turmas Disponíveis no Sistema.
 ### PROTÓTIPOS
 1. Listagem de Turmas
 
-
-
-
-  FLUXO PRINCIPAL
+### FLUXO PRINCIPAL
+Seq | Ação
 --------- | ------
-Arroz     | R$ 10
-Feijão    | R$ 8
-Batata    | R$ 7
-Macarrão  | R$ 8
+1    | R$ 10
+2   | R$ 8
+3  | R$ 7
+4  | R$ 8

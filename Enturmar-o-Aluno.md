@@ -28,15 +28,6 @@ Seq | Ação
 13|Usuário Seleciona Opção "Finalizar".
 14|Sistema Atualiza Listagem de Turmas com Contadores.
 
-
-
-
-
-
-
-
-
-
 ### FLUXO ALTERNATIVO
 **Alternativa ao passo 7**
 1. Usuário não preenche nome da turma.
@@ -57,21 +48,3 @@ Seq | Ação
 
 ### PROTÓTIPOS
 1. Listagem de Turmas
-
-### FLUXO PRINCIPAL
-Seq | Ação
---------- | ------
-1    | Usuário Acessa a Tela de Enturmação.
-2   | Sistema Exibe a Listagem de Turmas do Ano Letivo Atual.
-3  | Usuário Seleciona "Turma".
-4  | Sistema Exibe Alunos Enturmados na Turma Selecionada. 
-5  | Usuário Seleciona "Pesquisa de Alunos".
-6  | Sistema Exibe os Alunos Capacitados a Fazer Parte da Turma.
-7  | Usuário seleciona Aluno(s) a Serem Enturmados.
-8 |Usuário Clica em "Enturmar".
-9|Sistema Válida Regra RN1 - Validar número máximo de alunos da turma.
-10|Sistema Válida Regra RN2 - Não permitir Enturmação de Aluno com Pendência na Biblioteca.
-11|Sistema Válida Regra RN3 - Não permitir enturmação de aluno com pendencia Financeira.
-12|Sistema atualiza listagem de alunos na Turma.
-13|Usuário Seleciona Opção "Finalizar".
-14|Sistema Atualiza Listagem de Turmas com Contadores.

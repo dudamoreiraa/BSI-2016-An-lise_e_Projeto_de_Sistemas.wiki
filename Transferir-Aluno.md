@@ -45,10 +45,13 @@ Nº | Descrição do Fluxo Alternativo
 
 ### ESTRUTURA DE DADOS
 **Enturmação**
-1. Aluno.
-2. Turma.
-3. Data Hora.
-4. Usuário.
+
+Nº | Descrição de Pré-Condições
+--------- | ------
+1     | Aluno.
+2   | Turma.
+3  | Data Hora.
+4 | Usuário.
 
 ### REGRA DE NEGÓCIO
 1. RN1 Validar Número Máximo de Alunos por Turma.

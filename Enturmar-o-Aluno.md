@@ -21,7 +21,7 @@ Nº | Descrição
 3  | Usuário Seleciona "Turma".
 4  | Sistema Exibe Alunos Enturmados na Turma Selecionada. 
 5  | Usuário Seleciona "Pesquisa de Alunos".
-6  | Sistema Exibe os Alunos Capacitados a Fazer Parte da Turma.
+6  | Sistema Exibe os Alunos Adequados para Fazer Parte da Turma.
 7  | Usuário seleciona Aluno(s) a Serem Enturmados.
 8 |Usuário Clica em "Enturmar".
 9|Sistema Válida Regra RN1 - Validar número máximo de alunos da turma.
@@ -30,6 +30,12 @@ Nº | Descrição
 12|Sistema atualiza listagem de alunos na Turma.
 13|Usuário Seleciona Opção "Finalizar".
 14|Sistema Atualiza Listagem de Turmas com Contadores.
+
+### Fluxo Alternativo
+**Alternativa ao passo 9** - {Validação da RN1}
+
+
+
 
 ### ESTRUTURA DE DADOS
 **Alternativa ao passo 7**

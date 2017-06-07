@@ -11,7 +11,7 @@ Efetuar Enturmação de Alunos em Turmas Disponíveis no Sistema.
 3. [Cadastrar Responsáveis Acadêmicos](Cadastrar-Responsáveis-Acadêmicos)
 
 ### FLUXO PRINCIPAL
-Nº | Descrição
+Nº | Descrição, 
 --------- | ------
 1    | Usuário Acessa a Tela de Enturmação.
 2   | Sistema Exibe a Listagem de Turmas do Ano Letivo Atual.

@@ -40,8 +40,6 @@ Nº | Fluxo
 2   | Sistema Exibe Mensagem "Turma esta em uma Posição Elevada do Limite".
 3  | Sistema não Realiza Enturmação.
 
-
-
 ### ESTRUTURA DE DADOS
 **Alternativa ao passo 7**
 
@@ -56,10 +54,10 @@ Nº | Descrição
 
 Nº | Descrição
 --------- | ------
-1     | [Aluno](Cadastrar_Aluno)
-2   | [Turma](Cadastrar_Turma)
-3  | DATAHORA
-4  | USUÁRIO.
+1     | Aluno.
+2   | Turma.
+3  | Data Hora.
+4  | Usuário.
 
 ### REGRA DE NEGÓCIO
 
@@ -68,7 +66,4 @@ Nº | Regra
 1     | RN1 Validar número máximo de Alunos por Turma.
 2   | RN2 Não Permitir Enturmação de Aluno com Pendências Na Biblioteca.
 3  | RN3 Não Permitir Enturmação de Aluno com Pendência Financeira. 
-
-### PROTÓTIPOS
-1. Listagem de Turmas
 

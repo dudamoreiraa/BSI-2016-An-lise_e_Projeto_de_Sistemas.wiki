@@ -1,5 +1,3 @@
-## Sistema Acadêmico
-
 ## Cadastro
 
 - [Cadastro de Alunos](https://github.com/dudamoreiraa/BSI-2016-an-lise_e_projeto_de_sistemas/wiki/Cadastro-_de_Alunos)

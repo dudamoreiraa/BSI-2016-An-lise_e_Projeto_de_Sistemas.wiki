@@ -6,6 +6,13 @@ Efetuar Enturmação de Alunos em Turmas Disponíveis no Sistema.
 2. Coordenador.
 
 ### PRÉ-CONDIÇÕES
+
+Nº | Descrição
+--------- | ------
+1     | [Cadastrar Aluno](Cadastrar-Aluno)
+2   | [Cadastrar Turma](Cadastrar-Turma)
+3  | [Cadastrar Responsáveis Acadêmicos](Cadastrar-Responsáveis-Acadêmicos)
+
 1. [Cadastrar Aluno](Cadastrar-Aluno)
 2. [Cadastrar Turma](Cadastrar-Turma)
 3. [Cadastrar Responsáveis Acadêmicos](Cadastrar-Responsáveis-Acadêmicos)

@@ -15,10 +15,10 @@
 - [Enturmar o Aluno](Enturmar-o-Aluno)
 - [Transferir Aluno](Transferir-Aluno)
 - [Notas de Avaliações](Notas-Avaliações)
-- [Notas de Trabalhos](Notas-Trabalhos)
 - [Consultar Notas](Consultar-Notas)
-- [Consultar Agenda das Avaliações](Consultar-Agenda)
+- [Notas de Trabalhos](Notas-Trabalhos)
 - [Agendar Avaliações](Agendar-Avaliações)
+- [Consultar Agenda das Avaliações](Consultar-Agenda)
 
 ### FINANCEIRO
 - [Gerar Mensalidade](Gerar-Mensalidade)

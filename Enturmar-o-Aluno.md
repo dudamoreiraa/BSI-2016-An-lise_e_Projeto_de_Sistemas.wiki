@@ -7,7 +7,7 @@ Efetuar Enturmação de Alunos em Turmas Disponíveis no Sistema.
 
 ### PRÉ-CONDIÇÕES
 
-Nº | Descrição
+Nº | Pré Condições
 --------- | ------
 1     | [Cadastrar Aluno](Cadastrar-Aluno)
 2   | [Cadastrar Turma](Cadastrar-Turma)

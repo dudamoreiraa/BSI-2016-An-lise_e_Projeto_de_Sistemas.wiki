@@ -7,14 +7,15 @@ Efetuar Enturmação de Alunos em Turmas Disponíveis no Sistema.
 
 ### PRÉ-CONDIÇÕES
 
-Nº | Pré Condições
+Nº | Pré-Condições
 --------- | ------
 1     | [Cadastrar Aluno](Cadastrar-Aluno)
 2   | [Cadastrar Turma](Cadastrar-Turma)
 3  | [Cadastrar Responsáveis Acadêmicos](Cadastrar-Responsáveis-Acadêmicos)
 
 ### FLUXO PRINCIPAL
-Nº | Descrição 
+
+Nº | Fluxo
 :--------- | ------
 1    | Usuário Acessa a Tela de Enturmação.
 2   | Sistema Exibe a Listagem de Turmas do Ano Letivo Atual.
@@ -43,7 +44,7 @@ Nº | Fluxo
 ### ESTRUTURA DE DADOS
 **Alternativa ao passo 7**
 
-Nº | Descrição
+Nº | Estrutura
 --------- | ------
 1     | Usuário não preenche nome da turma.
 2   | Sistema valida RN1.
@@ -52,7 +53,7 @@ Nº | Descrição
 ### ESTRUTURA DE DADOS
 **ENTURMAÇÃO**
 
-Nº | Descrição
+Nº | Estrutura
 --------- | ------
 1     | Aluno.
 2   | Turma.

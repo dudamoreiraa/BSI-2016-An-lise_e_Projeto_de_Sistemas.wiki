@@ -11,13 +11,13 @@ Efetuar Enturmação de Alunos em Turmas Disponíveis no Sistema.
 3. [Cadastrar Responsáveis Acadêmicos](Cadastrar-Responsáveis-Acadêmicos)
 
 ### FLUXO PRINCIPAL
-1. |Usuário Acessa a Tela de Enturmação.|
+1. | Usuário Acessa a Tela de Enturmação. |
 ______________________________________________________________________
-2. |Sistema Exibe a Listagem de Turmas do Ano Letivo Atual.
-3. |Usuário Seleciona "Turma".
-4. |Sistema Exibe Alunos Enturmados na Turma Selecionada. 
-5. |Usuário Seleciona "Pesquisa de Alunos".
-6. |Usuário seleciona Aluno(s) a Serem Enturmados.
+2. | Sistema Exibe a Listagem de Turmas do Ano Letivo Atual. |
+3. | Usuário Seleciona "Turma".
+4. | Sistema Exibe Alunos Enturmados na Turma Selecionada. 
+5. | Usuário Seleciona "Pesquisa de Alunos".
+6. | Usuário seleciona Aluno(s) a Serem Enturmados.
 7. |Usuário Seleciona Aluno(s) a serem Enturmados
 8. |Usuário Clica em "Enturmar".
 9. |Sistema Válida Regra RN1 - Validar número máximo de alunos da turma.

@@ -31,16 +31,22 @@ Nº | Descrição de Fluxo Principal
 
 ### FLUXO ALTERNATIVO
 **Alternativa ao passo 9** - **Validação da RN1**
-1. Usuário deixa de Preencher e/ou Excede Valor no Campo de Notas.
-2. Sistema Exibe Mensagem "Preencha o Campo de Notas Corretamente".
-3. Sistema não Realiza as Notas. 
+
+Nº | Descrição de Fluxo Alternativo
+--------- | ------
+1 | Usuário deixa de Preencher e/ou Excede Valor no Campo de Notas.
+2 | Sistema Exibe Mensagem "Preencha o Campo de Notas Corretamente".
+3 | Sistema não Realiza as Notas. 
 
 ### ESTRUTURA DE DADOS
 **Transferência**
-1. Aluno.
-2. Turma.
-3. Disciplina.
-4. Notas.
+
+Nº | Descrição de Estrutura de Dados
+--------- | ------
+1 | Aluno.
+2 | Turma.
+3 | Disciplina.
+4 | Notas.
 
 ### REGRA DE NEGÓCIO
 1. Validar Notas (Valor Mínimo - 0, Valor Máximo - 10)

@@ -33,7 +33,7 @@ Nº | Descrição do Fluxo Principal
 ### ESTRUTURA DE DADOS
 **Consultar Notas**
 
-Nº | Descrição do Fluxo Principal
+Nº | Descrição de Estrutura de Dados
 --------- | ------
 1 | Aluno.
 2 | Disciplina.

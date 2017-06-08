@@ -22,13 +22,13 @@ Efetuar o Agendamento de Avaliações.
 10. Sistema Atualiza Listagem de Agendamento.
 
 ### FLUXO ALTERNATIVO
-**Alternativa ao passo 7 ** - **Validação da RN1**
+**Alternativa ao passo 7** - **Validação da RN1**
 
 1. Usuário Escolhe Dia/Horário que não tem Avaliação.
 2. Sistema Exibe Mensagem "Dia/Horário não Constam Avaliações Marcadas".
 3. Sistema não Autoriza o Agendamento da Avaliação.
 
-**Alternativa ao passo 8 ** - **Validação da RN2**
+**Alternativa ao passo 8** - **Validação da RN2**
 
 1. Usuário não Preencheu os Campos Obrigatórios.
 2. Sistema Exibe Mensagem "Preencha os Campos Obrigatórios (*)"

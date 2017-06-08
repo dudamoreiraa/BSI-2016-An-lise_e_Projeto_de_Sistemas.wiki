@@ -41,6 +41,8 @@ Nº | Descrição do Fluxo Alternativo
 2   | Sistema Exibe Mensagem "Turma esta em uma Posição Elevada do Limite".
 3  | Sistema não Realiza Enturmação.
 
+**Alternativa ao Passo 10** - **Validação RN2**
+
 Nº | Descrição do Fluxo Alternativo
 --------- | ------
 1     | Usuário Seleciona Aluno com Pendência Financeira na Instituição.

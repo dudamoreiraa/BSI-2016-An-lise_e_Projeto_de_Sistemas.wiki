@@ -42,4 +42,4 @@ Sistema não atualiza as notas.
 4. Notas.
 
 ### REGRA DE NEGÓCIO
-1. Validar Notas (Valor Mínimo - (0), Valor Máximo - (10))
+1. Validar Notas (Valor Mínimo - 0, Valor Máximo - 10)

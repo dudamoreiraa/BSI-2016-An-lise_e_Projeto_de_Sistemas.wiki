@@ -1,36 +1,38 @@
 ## DESCRIÇÃO
-Efetuar Cadastro de Notas Avaliativas no Sistema.
+Digitalizar Notas de Avaliações dos Alunos. 
 
 ### ATORES
-1. Secretária.
 2. Coordenador.
 3. Professor.
 
 ### PRÉ-CONDIÇÕES
-1. [Cadastrar Nota](Cadastrar-Nota)
-2. [Cadastrar Aluno](Cadastrar-Aluno)
+1. [Cadastrar Aluno](Cadastrar-Aluno)
+2. [Cadastrar Turma](Cadastrar-Turma)
+3. [Cadastrar Disciplina](Cadastrar-Disciplina)
 
 ### FLUXO PRINCIPAL
 1. Usuário Acessa a Tela de Notas Avaliativas de Aluno.
-2. Sistema Exibe a Listagem de Notas Avaliativas de Alunos. (Código, Notas Avaliativas/Limite).
-3. Usuário Seleciona Aluno.
-4. Sistema Exibe Notas Avaliativas de Aluno Selecionada.
-5. Preenche Informações.
-6. Usuário Seleciona Pesquisa de Alunos.
-7. Usuário Seleciona Aluno(s) a serem Transferidos.
-8. Usuário Clica em "Notas Avaliativas".
-9. Sistema Válida Regra RN1 - Validar número máximo de alunos de transferência de aluno.
-10. Sistema Válida Regra RN2 - Não permitir Transferência de Aluno com Pendência na Biblioteca.
-11. Sistema Válida Regra RN3 - Não permitir transferir de aluno com pendencia Financeira.
-12. Sistema atualiza listagem de alunos na Turma.
-13. Usuário SELECIONA OPÇÃO "Finalizar".
-14. Sistema Atualiza Listagem de Turmas com Contadores.
+2. Sistema Exibe a Listagem Disciplina.
+3. Usuário Seleciona "Disciplina e Turma". 
+4. Sistema Abre Campo de "Notas de Avaliações". 
+5. Usuário Seleciona "Adiciona Nota". 
+6. Sistema Exibe Planilha de Notas. 
+7. Sistema Exibe Aluno na Turma Selecionada. 
+8. Usuário Preenche os Campos das Notas. 
+9. Sistema Válida Regra RN1 - Validar Notas. Usuário seleciona opção "Finalizar"
+10. Usuário Seleciona Opção "Finalizar".
+11. Sistema Atualiza Listagem de Notas das Avaliações dos Alunos.
+
+Usuário deixa de preencher e/ou excede valor no campo de notas.
+Sistema exibe mensagem "Preencha o campo de notas corretamente".
+Sistema não atualiza as notas.
+
 
 ### FLUXO ALTERNATIVO
-**Alternativa ao passo 7**
-1. Usuário não preenche nome da turma.
-2. Sistema valida RN1.
-3. Sistema exibe a mensagem "Nome da turma deve conter 5 caracteres".
+**Alternativa ao passo 9** - **Validação da RN1**
+1. Usuário deixa de Preencher e/ou Excede Valor no Campo de Notas.
+2. Sistema Exibe Mensagem "Preencha o Campo de Notas Corretamente".
+3. Sistema Atualiza as Notas. 
 
 ### ESTRUTURA DE DADOS
 **Transferência**

@@ -32,19 +32,14 @@ Sistema não atualiza as notas.
 **Alternativa ao passo 9** - **Validação da RN1**
 1. Usuário deixa de Preencher e/ou Excede Valor no Campo de Notas.
 2. Sistema Exibe Mensagem "Preencha o Campo de Notas Corretamente".
-3. Sistema Atualiza as Notas. 
+3. Sistema não Realiza as Notas. 
 
 ### ESTRUTURA DE DADOS
 **Transferência**
-1. [Aluno](Cadastrar_Aluno)
-2. [Turma](Cadastrar_Turma)
-3. DATAHORA
-4. USUÁRIO
+1. Aluno.
+2. Turma.
+3. Disciplina.
+4. Notas.
 
 ### REGRA DE NEGÓCIO
-1. RN1 Validar número máximo de Alunos por Turma.
-2. RN2 Não Permitir Transferência de Aluno com Pendências Na Biblioteca.
-3. RN3 Não Permitir Transferência de Aluno com Pendência Financeira. 
-
-### PROTÓTIPOS
-1. Listagem de Turmas
+1. Validar Notas (Valor Mínimo - (0), Valor Máximo - (10))

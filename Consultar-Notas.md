@@ -1,5 +1,4 @@
 ### DESCRIÇÃO
-
 Consultar Notas de Avaliações e Trabalhos dos Alunos.
 
 ### ATORES

@@ -41,10 +41,10 @@ Nº | Descrição de Fluxo Alternativo
 --------- | ------
 1 | Usuário não Preencheu os Campos Obrigatórios.
 2 | Sistema Exibe Mensagem "Preencha os Campos Obrigatórios (*)"
-3 | Sistema não Aprova o Agendamento da Avaliação.
+3 | Sistema não Aprova a Consulta Agendamento.
 
 ### ESTRUTURA DE DADOS
-**Agendar Avaliações**
+**Consultar Agendamento**
 
 Nº | Descrição de Estrutura de Dados
 --------- | ------

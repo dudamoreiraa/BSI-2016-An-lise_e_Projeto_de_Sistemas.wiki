@@ -1,7 +1,7 @@
 ### DESCRIÇÃO
 Efetuar a Consulta de Agendamento.
 
-### Atores.
+### ATORES.
 1. Professor.
 
 ### PRÉ-CONDIÇÕES
@@ -13,7 +13,7 @@ Nº | Descrição de Pré Condições
 3 | [Cadastrar Data](Cadastrar-Data)
 4 | [Cadastrar Hora](Cadastrar-Hora)
 
-### Fluxo Principal
+### FLUXO PRINCIPAL
 
 Nº | Descrição de Fluxo Principal
 --------- | ------
@@ -57,7 +57,7 @@ Nº | Descrição de Estrutura de Dados
 5 | Data.
 6 | Hora.
 
-### Regras de Negócio
+### REGRAS DE NEGÓCIO
 
 Nº | Descrição de Regra de Negócio
 --------- | ------

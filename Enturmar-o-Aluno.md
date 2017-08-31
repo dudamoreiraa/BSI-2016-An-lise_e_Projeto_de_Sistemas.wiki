@@ -64,8 +64,9 @@ Nº | Descrição de Estrutura de Dados
 --------- | ------
 1     | Aluno.
 2   | Turma.
-3  | Data Hora.
-4  | Usuário.
+3  | Data. 
+4  | Hora.
+5  | Usuário.
 
 ### REGRA DE NEGÓCIO
 

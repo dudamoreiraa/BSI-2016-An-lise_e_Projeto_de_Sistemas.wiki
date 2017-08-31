@@ -51,8 +51,9 @@ Nº | Descrição de Estrutura de Dados
 1 | Aluno.
 2 | Disciplina.
 3 | Turma.
-4 | Assunto da Avaliação.
+4 | Assunto.
 5 | Data.
+6 | Hora.
 
 ### Regras de Negócio
 

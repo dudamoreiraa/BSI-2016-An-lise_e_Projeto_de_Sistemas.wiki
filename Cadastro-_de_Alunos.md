@@ -28,8 +28,8 @@ Efetuar Cadastro de Aluno no Sistema.
 6. Endereço.
 7. Nome do Pai.
 8. Nome da Mãe.
-9. Telefones para Contato.
-10. Email.
+9. Telefone.
+10. Celular.
 
 ### REGRA DE NEGÓCIO
 1. Válidar o Preenchimento do campo de Cadastramento (Tamanho Mínimo, selecionar Opções).

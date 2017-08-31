@@ -27,9 +27,10 @@ Alternativa ao passo 5.
 ### ESTRUTURA DE DADOS
 
 1. Nome.
-2. Aluno pelo Qual é Responsável.
+2. Responsável.
 3. Endereço.
 4. Telefone.
+5. Email.
 
 ### REGRAS-DE-NEGÓCIO
 1. R1 - Válida Preenchimento dos Campos Obrigatórios.

@@ -27,6 +27,7 @@ Efetuar Cadastro de Disciplina no Sistema.
 **Disciplina**
 1. Professor.
 2. Nome Disciplina.
+3. Turma.
 
 ### REGRA DE NEGÓCIO
 1. Válidar a disciplina.
